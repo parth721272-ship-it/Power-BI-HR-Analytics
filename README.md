@@ -1,59 +1,116 @@
-# Power BI HR Analytics Dashboard
+# 📊 HR Analytics Dashboard | Power BI
 
-## Project Overview
-This project is an interactive Human Resources (HR) Analytics Dashboard created using Microsoft Power BI. It focuses on workforce overview, employee attrition analysis, and compensation analysis to help understand employee-related data and support data-driven HR decisions.
+### Human Resources Analytics Project | Microsoft Power BI
 
-## Project Objectives
+## 📌 Project Overview
+
+This project presents an interactive HR Analytics Dashboard developed using Microsoft Power BI.
+
+The dashboard explores workforce information, employee attrition, and compensation patterns to help understand HR data and support data-driven workforce decisions.
+
+It is organized into three report pages: Workforce Overview, Attrition Analysis, and Compensation Analysis.
+
+## 🎯 Project Objectives
+
 - Analyze overall workforce information.
-- Understand employee attrition patterns.
-- Explore employee compensation.
-- Present HR metrics through interactive dashboards.
-- Improve data visualization and reporting skills.
+- Explore employee attrition patterns.
+- Understand workforce compensation.
+- Present important HR metrics through interactive visualizations.
+- Support data-driven HR reporting and decision-making.
 
-## Dashboard Pages
+## 🛠️ Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| Microsoft Power BI Desktop | Dashboard development |
+| Power Query | Data preparation |
+| DAX | Measures and calculations |
+| Data Visualization | HR reporting and analysis |
+
+## 📈 Dashboard Pages
 
 ### 1. Workforce Overview
-Provides a summary of workforce information using visualizations and key performance indicators (KPIs).
+
+Provides a summary of workforce information through KPIs and visualizations.
+
+![Workforce Overview](Screenshots/Workforce%20Overview.png)
 
 ### 2. Attrition Analysis
-Focuses on employee attrition patterns to help identify trends and areas that may require further investigation.
+
+Explores employee attrition patterns and highlights areas that may require further investigation.
+
+![Attrition Analysis](Screenshots/Attrition%20Analysis.png)
 
 ### 3. Compensation Analysis
-Presents compensation-related information to support the analysis of employee pay and workforce compensation patterns.
 
-## Tools and Technologies
-- Microsoft Power BI Desktop
-- Data visualization
-- Data analysis
-- Interactive reports and dashboards
-- Power Query for data preparation, where applicable
+Presents employee compensation information to help explore pay patterns across the workforce.
 
-## Key Features
-- Multiple report pages for HR analysis.
-- KPI cards and data visualizations.
-- Interactive exploration of workforce data.
-- Attrition and compensation reporting.
-- A structured dashboard layout for easier interpretation.
+![Compensation Analysis](Screenshots/Compensesion.png)
 
-## Skills Demonstrated
-- Power BI report development
-- Data visualization
-- HR analytics
-- Dashboard design
-- Analytical thinking
-- Business intelligence reporting
+## 🔍 Key Areas of Analysis
 
-## Business Value
-This dashboard demonstrates how HR data can be organized into meaningful visual reports. It can help HR teams explore workforce composition, review attrition trends, and understand compensation patterns.
+- Overall workforce composition
+- Employee attrition patterns
+- Compensation distribution
+- HR performance indicators
+- Interactive exploration of workforce data
 
-The findings should be interpreted in the context of the underlying dataset and should not be treated as proof of the causes of employee attrition.
+## 💡 Business Value
 
-## Project File
-The Power BI report is available in the file:
+This dashboard demonstrates how HR data can be transformed into meaningful visual reports.
 
-`Project_4.pbix`
+It can help HR teams:
 
-Open the file using Microsoft Power BI Desktop to explore the dashboard pages and visualizations.
+- Monitor workforce information.
+- Explore employee attrition trends.
+- Review compensation patterns.
+- Identify areas for further HR investigation.
+- Support workforce planning and reporting.
 
-## Conclusion
-This project demonstrates the practical application of Microsoft Power BI for HR analytics. It combines workforce overview, attrition analysis, and compensation reporting in an interactive dashboard, showcasing foundational business intelligence and data visualization skills.
+*Note: Dashboard observations should be validated against the underlying dataset. Attrition patterns alone do not establish the causes of employee turnover.*
+
+## 📁 Repository Structure
+
+```text
+Ms_Power_bi-Project-4/
+│
+├── Project_4.pbix
+├── README.md
+│
+└── Screenshots/
+    ├── Workforce Overview.png
+    ├── Attrition Analysis.png
+    └── Compensesion.png
+```
+
+## 🚀 How to Explore the Project
+
+1. Open the repository on GitHub.
+2. Download `Project_4.pbix`.
+3. Open the file using Microsoft Power BI Desktop.
+4. Review the three dashboard pages.
+5. Explore the available visuals and report interactions.
+
+## 📚 Skills Demonstrated
+
+- Microsoft Power BI
+- HR Analytics
+- Data Visualization
+- Dashboard Development
+- Power Query
+- DAX
+- KPI Reporting
+- Business Intelligence
+- Analytical Thinking
+
+## 👨‍💻 Author
+
+**Parth Patel**
+
+Aspiring Data Analyst | Power BI | Excel | SQL | Python
+
+📍 Surat, Gujarat, India
+
+---
+
+⭐ Explore the repository to view the Power BI dashboard and its screenshots.
