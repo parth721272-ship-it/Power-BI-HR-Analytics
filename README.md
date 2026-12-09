@@ -72,7 +72,7 @@ It can help HR teams:
 ## 📁 Repository Structure
 
 ```text
-Ms_Power_bi-Project-4/
+Power-BI-HR-Analytics/
 │
 ├── Project_4.pbix
 ├── README.md
